@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-04T20:55:54.542Z",
+  "generated_at": "2026-12-05T07:55:27.750Z",
   "tables_edition": "CHS Vol. 5, 2026/01",
   "window": {
-    "from": "2026-12-04T12:55:23Z",
-    "to": "2026-12-07T20:55:23Z"
+    "from": "2026-12-04T23:55:00Z",
+    "to": "2026-12-08T07:55:00Z"
   },
   "reference_stations": [
     {
@@ -15,21 +15,6 @@
       "floodDirection": 216,
       "ebbDirection": 55,
       "events": [
-        {
-          "t": 1796397900000,
-          "value": 2.6,
-          "qualifier": "EXTREMA_EBB"
-        },
-        {
-          "t": 1796409240000,
-          "value": 0,
-          "qualifier": "SLACK"
-        },
-        {
-          "t": 1796420280000,
-          "value": 2.6,
-          "qualifier": "EXTREMA_FLOOD"
-        },
         {
           "t": 1796430840000,
           "value": 0,
@@ -144,6 +129,21 @@
           "t": 1796675040000,
           "value": 0,
           "qualifier": "SLACK"
+        },
+        {
+          "t": 1796686080000,
+          "value": 3,
+          "qualifier": "EXTREMA_FLOOD"
+        },
+        {
+          "t": 1796697480000,
+          "value": 0,
+          "qualifier": "SLACK"
+        },
+        {
+          "t": 1796709540000,
+          "value": 3.9,
+          "qualifier": "EXTREMA_EBB"
         }
       ]
     },
@@ -156,26 +156,6 @@
       "floodDirection": 130,
       "ebbDirection": 305,
       "events": [
-        {
-          "t": 1796391960000,
-          "value": 0.492,
-          "qualifier": "EXTREMA_EBB"
-        },
-        {
-          "t": 1796398680000,
-          "value": 0,
-          "qualifier": "SLACK"
-        },
-        {
-          "t": 1796411820000,
-          "value": 1.802,
-          "qualifier": "EXTREMA_FLOOD"
-        },
-        {
-          "t": 1796420880000,
-          "value": 0,
-          "qualifier": "SLACK"
-        },
         {
           "t": 1796437980000,
           "value": 2.385,
@@ -285,6 +265,26 @@
           "t": 1796669280000,
           "value": 0,
           "qualifier": "SLACK"
+        },
+        {
+          "t": 1796677380000,
+          "value": 0.863,
+          "qualifier": "EXTREMA_FLOOD"
+        },
+        {
+          "t": 1796684940000,
+          "value": 0,
+          "qualifier": "SLACK"
+        },
+        {
+          "t": 1796702760000,
+          "value": 2.523,
+          "qualifier": "EXTREMA_EBB"
+        },
+        {
+          "t": 1796713380000,
+          "value": 0,
+          "qualifier": "SLACK"
         }
       ]
     },
@@ -297,21 +297,6 @@
       "floodDirection": 40,
       "ebbDirection": 201,
       "events": [
-        {
-          "t": 1796398980000,
-          "value": 1.263,
-          "qualifier": "EXTREMA_FLOOD"
-        },
-        {
-          "t": 1796408040000,
-          "value": 0,
-          "qualifier": "SLACK"
-        },
-        {
-          "t": 1796420700000,
-          "value": 1.112,
-          "qualifier": "EXTREMA_EBB"
-        },
         {
           "t": 1796434980000,
           "value": 0,
@@ -426,6 +411,21 @@
           "t": 1796674860000,
           "value": 0,
           "qualifier": "SLACK"
+        },
+        {
+          "t": 1796686980000,
+          "value": 1.227,
+          "qualifier": "EXTREMA_EBB"
+        },
+        {
+          "t": 1796702700000,
+          "value": 0,
+          "qualifier": "SLACK"
+        },
+        {
+          "t": 1796713860000,
+          "value": 1.372,
+          "qualifier": "EXTREMA_FLOOD"
         }
       ]
     },
@@ -438,21 +438,6 @@
       "floodDirection": 130,
       "ebbDirection": 310,
       "events": [
-        {
-          "t": 1796398740000,
-          "value": 0,
-          "qualifier": "SLACK"
-        },
-        {
-          "t": 1796410020000,
-          "value": 1.4,
-          "qualifier": "EXTREMA_FLOOD"
-        },
-        {
-          "t": 1796421480000,
-          "value": 0,
-          "qualifier": "SLACK"
-        },
         {
           "t": 1796432700000,
           "value": 1.4,
@@ -562,6 +547,26 @@
           "t": 1796668320000,
           "value": 0,
           "qualifier": "SLACK"
+        },
+        {
+          "t": 1796679240000,
+          "value": 1.5,
+          "qualifier": "EXTREMA_FLOOD"
+        },
+        {
+          "t": 1796690040000,
+          "value": 0,
+          "qualifier": "SLACK"
+        },
+        {
+          "t": 1796701500000,
+          "value": 1.4,
+          "qualifier": "EXTREMA_EBB"
+        },
+        {
+          "t": 1796713020000,
+          "value": 0,
+          "qualifier": "SLACK"
         }
       ]
     },
@@ -574,21 +579,6 @@
       "floodDirection": 95,
       "ebbDirection": 275,
       "events": [
-        {
-          "t": 1796396280000,
-          "value": 0,
-          "qualifier": "SLACK"
-        },
-        {
-          "t": 1796407200000,
-          "value": 5.447,
-          "qualifier": "EXTREMA_FLOOD"
-        },
-        {
-          "t": 1796417460000,
-          "value": 0,
-          "qualifier": "SLACK"
-        },
         {
           "t": 1796429700000,
           "value": 6.525,
@@ -703,6 +693,21 @@
           "t": 1796675160000,
           "value": 4.77,
           "qualifier": "EXTREMA_FLOOD"
+        },
+        {
+          "t": 1796684400000,
+          "value": 0,
+          "qualifier": "SLACK"
+        },
+        {
+          "t": 1796696100000,
+          "value": 6.218,
+          "qualifier": "EXTREMA_EBB"
+        },
+        {
+          "t": 1796707200000,
+          "value": 0,
+          "qualifier": "SLACK"
         }
       ]
     },
@@ -715,21 +720,6 @@
       "floodDirection": 325,
       "ebbDirection": 145,
       "events": [
-        {
-          "t": 1796395020000,
-          "value": 2.156,
-          "qualifier": "EXTREMA_FLOOD"
-        },
-        {
-          "t": 1796404860000,
-          "value": 0,
-          "qualifier": "SLACK"
-        },
-        {
-          "t": 1796416500000,
-          "value": 2.752,
-          "qualifier": "EXTREMA_EBB"
-        },
         {
           "t": 1796429700000,
           "value": 0,
@@ -844,6 +834,21 @@
           "t": 1796671980000,
           "value": 0,
           "qualifier": "SLACK"
+        },
+        {
+          "t": 1796683680000,
+          "value": 3.365,
+          "qualifier": "EXTREMA_EBB"
+        },
+        {
+          "t": 1796697600000,
+          "value": 0,
+          "qualifier": "SLACK"
+        },
+        {
+          "t": 1796708340000,
+          "value": 2.89,
+          "qualifier": "EXTREMA_FLOOD"
         }
       ]
     },
@@ -856,21 +861,6 @@
       "floodDirection": 32,
       "ebbDirection": 212,
       "events": [
-        {
-          "t": 1796397180000,
-          "value": 2,
-          "qualifier": "EXTREMA_EBB"
-        },
-        {
-          "t": 1796408040000,
-          "value": 0,
-          "qualifier": "SLACK"
-        },
-        {
-          "t": 1796418960000,
-          "value": 1.8,
-          "qualifier": "EXTREMA_FLOOD"
-        },
         {
           "t": 1796430900000,
           "value": 0,
@@ -985,6 +975,21 @@
           "t": 1796676480000,
           "value": 0,
           "qualifier": "SLACK"
+        },
+        {
+          "t": 1796687580000,
+          "value": 2.2,
+          "qualifier": "EXTREMA_FLOOD"
+        },
+        {
+          "t": 1796699640000,
+          "value": 0,
+          "qualifier": "SLACK"
+        },
+        {
+          "t": 1796710020000,
+          "value": 1.8,
+          "qualifier": "EXTREMA_EBB"
         }
       ]
     },
@@ -997,26 +1002,6 @@
       "floodDirection": 90,
       "ebbDirection": 270,
       "events": [
-        {
-          "t": 1796391840000,
-          "value": 1.512,
-          "qualifier": "EXTREMA_EBB"
-        },
-        {
-          "t": 1796400420000,
-          "value": 0,
-          "qualifier": "SLACK"
-        },
-        {
-          "t": 1796410740000,
-          "value": 1.907,
-          "qualifier": "EXTREMA_FLOOD"
-        },
-        {
-          "t": 1796420460000,
-          "value": 0,
-          "qualifier": "SLACK"
-        },
         {
           "t": 1796436000000,
           "value": 5.007,
@@ -1126,6 +1111,26 @@
           "t": 1796670780000,
           "value": 0,
           "qualifier": "SLACK"
+        },
+        {
+          "t": 1796677080000,
+          "value": 1.021,
+          "qualifier": "EXTREMA_FLOOD"
+        },
+        {
+          "t": 1796684760000,
+          "value": 0,
+          "qualifier": "SLACK"
+        },
+        {
+          "t": 1796702520000,
+          "value": 5.241,
+          "qualifier": "EXTREMA_EBB"
+        },
+        {
+          "t": 1796714820000,
+          "value": 0,
+          "qualifier": "SLACK"
         }
       ]
     },
@@ -1138,26 +1143,6 @@
       "floodDirection": 135,
       "ebbDirection": 315,
       "events": [
-        {
-          "t": 1796392200000,
-          "value": 1.298,
-          "qualifier": "EXTREMA_EBB"
-        },
-        {
-          "t": 1796400660000,
-          "value": 0,
-          "qualifier": "SLACK"
-        },
-        {
-          "t": 1796411940000,
-          "value": 2.136,
-          "qualifier": "EXTREMA_FLOOD"
-        },
-        {
-          "t": 1796421660000,
-          "value": 0,
-          "qualifier": "SLACK"
-        },
         {
           "t": 1796435940000,
           "value": 4.306,
@@ -1267,6 +1252,26 @@
           "t": 1796671980000,
           "value": 0,
           "qualifier": "SLACK"
+        },
+        {
+          "t": 1796679060000,
+          "value": 0.869,
+          "qualifier": "EXTREMA_FLOOD"
+        },
+        {
+          "t": 1796685360000,
+          "value": 0,
+          "qualifier": "SLACK"
+        },
+        {
+          "t": 1796701740000,
+          "value": 4.628,
+          "qualifier": "EXTREMA_EBB"
+        },
+        {
+          "t": 1796714880000,
+          "value": 0,
+          "qualifier": "SLACK"
         }
       ]
     },
@@ -1279,21 +1284,6 @@
       "floodDirection": 4,
       "ebbDirection": 192,
       "events": [
-        {
-          "t": 1796399700000,
-          "value": 0.931,
-          "qualifier": "EXTREMA_FLOOD"
-        },
-        {
-          "t": 1796408820000,
-          "value": 0,
-          "qualifier": "SLACK"
-        },
-        {
-          "t": 1796420100000,
-          "value": 0.702,
-          "qualifier": "EXTREMA_EBB"
-        },
         {
           "t": 1796432880000,
           "value": 0,
@@ -1408,6 +1398,21 @@
           "t": 1796674980000,
           "value": 0,
           "qualifier": "SLACK"
+        },
+        {
+          "t": 1796686320000,
+          "value": 0.886,
+          "qualifier": "EXTREMA_EBB"
+        },
+        {
+          "t": 1796698440000,
+          "value": 0,
+          "qualifier": "SLACK"
+        },
+        {
+          "t": 1796712780000,
+          "value": 1.508,
+          "qualifier": "EXTREMA_FLOOD"
         }
       ]
     },
@@ -1420,26 +1425,6 @@
       "floodDirection": 90,
       "ebbDirection": 270,
       "events": [
-        {
-          "t": 1796392560000,
-          "value": 0.848,
-          "qualifier": "EXTREMA_EBB"
-        },
-        {
-          "t": 1796402520000,
-          "value": 0,
-          "qualifier": "SLACK"
-        },
-        {
-          "t": 1796410200000,
-          "value": 0.523,
-          "qualifier": "EXTREMA_FLOOD"
-        },
-        {
-          "t": 1796417640000,
-          "value": 0,
-          "qualifier": "SLACK"
-        },
         {
           "t": 1796435520000,
           "value": 2.183,
@@ -1524,6 +1509,21 @@
           "t": 1796664240000,
           "value": 1.056,
           "qualifier": "EXTREMA_EBB"
+        },
+        {
+          "t": 1796678580000,
+          "value": 0,
+          "qualifier": "WEAK_AND_VARIABLE"
+        },
+        {
+          "t": 1796700720000,
+          "value": 2.22,
+          "qualifier": "EXTREMA_EBB"
+        },
+        {
+          "t": 1796714100000,
+          "value": 0,
+          "qualifier": "SLACK"
         }
       ]
     },
@@ -1536,21 +1536,6 @@
       "floodDirection": 50,
       "ebbDirection": 230,
       "events": [
-        {
-          "t": 1796397600000,
-          "value": 0,
-          "qualifier": "SLACK"
-        },
-        {
-          "t": 1796407140000,
-          "value": 2.636,
-          "qualifier": "EXTREMA_FLOOD"
-        },
-        {
-          "t": 1796414400000,
-          "value": 0,
-          "qualifier": "SLACK"
-        },
         {
           "t": 1796430480000,
           "value": 4.862,
@@ -1665,6 +1650,21 @@
           "t": 1796673840000,
           "value": 1.858,
           "qualifier": "EXTREMA_FLOOD"
+        },
+        {
+          "t": 1796680080000,
+          "value": 0,
+          "qualifier": "SLACK"
+        },
+        {
+          "t": 1796694780000,
+          "value": 5.237,
+          "qualifier": "EXTREMA_EBB"
+        },
+        {
+          "t": 1796708460000,
+          "value": 0,
+          "qualifier": "SLACK"
         }
       ]
     },
@@ -1677,21 +1677,6 @@
       "floodDirection": 45,
       "ebbDirection": 225,
       "events": [
-        {
-          "t": 1796397720000,
-          "value": 0,
-          "qualifier": "SLACK"
-        },
-        {
-          "t": 1796407320000,
-          "value": 2.127,
-          "qualifier": "EXTREMA_FLOOD"
-        },
-        {
-          "t": 1796416260000,
-          "value": 0,
-          "qualifier": "SLACK"
-        },
         {
           "t": 1796430060000,
           "value": 4.49,
@@ -1806,6 +1791,21 @@
           "t": 1796675400000,
           "value": 1.089,
           "qualifier": "EXTREMA_FLOOD"
+        },
+        {
+          "t": 1796681760000,
+          "value": 0,
+          "qualifier": "SLACK"
+        },
+        {
+          "t": 1796696280000,
+          "value": 4.329,
+          "qualifier": "EXTREMA_EBB"
+        },
+        {
+          "t": 1796708100000,
+          "value": 0,
+          "qualifier": "SLACK"
         }
       ]
     },
@@ -1818,21 +1818,6 @@
       "floodDirection": 30,
       "ebbDirection": 210,
       "events": [
-        {
-          "t": 1796395080000,
-          "value": 0,
-          "qualifier": "SLACK"
-        },
-        {
-          "t": 1796405460000,
-          "value": 4.195,
-          "qualifier": "EXTREMA_FLOOD"
-        },
-        {
-          "t": 1796415420000,
-          "value": 0,
-          "qualifier": "SLACK"
-        },
         {
           "t": 1796429100000,
           "value": 5.003,
@@ -1947,6 +1932,21 @@
           "t": 1796672700000,
           "value": 3.085,
           "qualifier": "EXTREMA_FLOOD"
+        },
+        {
+          "t": 1796681580000,
+          "value": 0,
+          "qualifier": "SLACK"
+        },
+        {
+          "t": 1796694780000,
+          "value": 4.809,
+          "qualifier": "EXTREMA_EBB"
+        },
+        {
+          "t": 1796706660000,
+          "value": 0,
+          "qualifier": "SLACK"
         }
       ]
     },
@@ -1959,26 +1959,6 @@
       "floodDirection": 80,
       "ebbDirection": 260,
       "events": [
-        {
-          "t": 1796395140000,
-          "value": 0,
-          "qualifier": "SLACK"
-        },
-        {
-          "t": 1796404620000,
-          "value": 2.914,
-          "qualifier": "EXTREMA_FLOOD"
-        },
-        {
-          "t": 1796413440000,
-          "value": 0,
-          "qualifier": "SLACK"
-        },
-        {
-          "t": 1796428200000,
-          "value": 5.011,
-          "qualifier": "EXTREMA_EBB"
-        },
         {
           "t": 1796440200000,
           "value": 0,
@@ -2088,6 +2068,21 @@
           "t": 1796671920000,
           "value": 2.037,
           "qualifier": "EXTREMA_FLOOD"
+        },
+        {
+          "t": 1796679060000,
+          "value": 0,
+          "qualifier": "SLACK"
+        },
+        {
+          "t": 1796694000000,
+          "value": 4.737,
+          "qualifier": "EXTREMA_EBB"
+        },
+        {
+          "t": 1796706540000,
+          "value": 0,
+          "qualifier": "SLACK"
         }
       ]
     },
@@ -2100,26 +2095,6 @@
       "floodDirection": 355,
       "ebbDirection": 155,
       "events": [
-        {
-          "t": 1796394240000,
-          "value": 0,
-          "qualifier": "SLACK"
-        },
-        {
-          "t": 1796404980000,
-          "value": 4.376,
-          "qualifier": "EXTREMA_FLOOD"
-        },
-        {
-          "t": 1796414700000,
-          "value": 0,
-          "qualifier": "SLACK"
-        },
-        {
-          "t": 1796427660000,
-          "value": 6.123,
-          "qualifier": "EXTREMA_EBB"
-        },
         {
           "t": 1796439180000,
           "value": 0,
@@ -2229,6 +2204,21 @@
           "t": 1796672040000,
           "value": 3.524,
           "qualifier": "EXTREMA_FLOOD"
+        },
+        {
+          "t": 1796681520000,
+          "value": 0,
+          "qualifier": "SLACK"
+        },
+        {
+          "t": 1796693880000,
+          "value": 5.779,
+          "qualifier": "EXTREMA_EBB"
+        },
+        {
+          "t": 1796705340000,
+          "value": 0,
+          "qualifier": "SLACK"
         }
       ]
     },
@@ -2241,31 +2231,6 @@
       "floodDirection": 135,
       "ebbDirection": 315,
       "events": [
-        {
-          "t": 1796390580000,
-          "value": 0,
-          "qualifier": "SLACK"
-        },
-        {
-          "t": 1796397420000,
-          "value": 2.543,
-          "qualifier": "EXTREMA_EBB"
-        },
-        {
-          "t": 1796403300000,
-          "value": 0,
-          "qualifier": "SLACK"
-        },
-        {
-          "t": 1796415540000,
-          "value": 8.578,
-          "qualifier": "EXTREMA_FLOOD"
-        },
-        {
-          "t": 1796426280000,
-          "value": 0,
-          "qualifier": "SLACK"
-        },
         {
           "t": 1796446080000,
           "value": 12.268,
@@ -2375,6 +2340,21 @@
           "t": 1796674080000,
           "value": 0,
           "qualifier": "SLACK"
+        },
+        {
+          "t": 1796682540000,
+          "value": 4.201,
+          "qualifier": "EXTREMA_FLOOD"
+        },
+        {
+          "t": 1796688540000,
+          "value": 0,
+          "qualifier": "SLACK"
+        },
+        {
+          "t": 1796712360000,
+          "value": 11.673,
+          "qualifier": "EXTREMA_EBB"
         }
       ]
     },
@@ -2387,21 +2367,6 @@
       "floodDirection": 180,
       "ebbDirection": 0,
       "events": [
-        {
-          "t": 1796398620000,
-          "value": 0,
-          "qualifier": "SLACK"
-        },
-        {
-          "t": 1796408520000,
-          "value": 6.953,
-          "qualifier": "EXTREMA_FLOOD"
-        },
-        {
-          "t": 1796418480000,
-          "value": 0,
-          "qualifier": "SLACK"
-        },
         {
           "t": 1796431380000,
           "value": 10.629,
@@ -2516,6 +2481,21 @@
           "t": 1796676780000,
           "value": 5.983,
           "qualifier": "EXTREMA_FLOOD"
+        },
+        {
+          "t": 1796686020000,
+          "value": 0,
+          "qualifier": "SLACK"
+        },
+        {
+          "t": 1796698920000,
+          "value": 10.701,
+          "qualifier": "EXTREMA_EBB"
+        },
+        {
+          "t": 1796709660000,
+          "value": 0,
+          "qualifier": "SLACK"
         }
       ]
     },
@@ -2528,21 +2508,6 @@
       "floodDirection": 40,
       "ebbDirection": 220,
       "events": [
-        {
-          "t": 1796397000000,
-          "value": 0,
-          "qualifier": "SLACK"
-        },
-        {
-          "t": 1796407320000,
-          "value": 5.099,
-          "qualifier": "EXTREMA_FLOOD"
-        },
-        {
-          "t": 1796416920000,
-          "value": 0,
-          "qualifier": "SLACK"
-        },
         {
           "t": 1796429880000,
           "value": 6.887,
@@ -2657,6 +2622,21 @@
           "t": 1796675760000,
           "value": 4.819,
           "qualifier": "EXTREMA_FLOOD"
+        },
+        {
+          "t": 1796684460000,
+          "value": 0,
+          "qualifier": "SLACK"
+        },
+        {
+          "t": 1796696400000,
+          "value": 6.31,
+          "qualifier": "EXTREMA_EBB"
+        },
+        {
+          "t": 1796707500000,
+          "value": 0,
+          "qualifier": "SLACK"
         }
       ]
     },
@@ -2669,21 +2649,6 @@
       "floodDirection": 120,
       "ebbDirection": 300,
       "events": [
-        {
-          "t": 1796396160000,
-          "value": 0,
-          "qualifier": "SLACK"
-        },
-        {
-          "t": 1796406840000,
-          "value": 5.099,
-          "qualifier": "EXTREMA_FLOOD"
-        },
-        {
-          "t": 1796416680000,
-          "value": 0,
-          "qualifier": "SLACK"
-        },
         {
           "t": 1796429400000,
           "value": 6.998,
@@ -2798,6 +2763,21 @@
           "t": 1796674920000,
           "value": 4.776,
           "qualifier": "EXTREMA_FLOOD"
+        },
+        {
+          "t": 1796684100000,
+          "value": 0,
+          "qualifier": "SLACK"
+        },
+        {
+          "t": 1796696040000,
+          "value": 6.45,
+          "qualifier": "EXTREMA_EBB"
+        },
+        {
+          "t": 1796706900000,
+          "value": 0,
+          "qualifier": "SLACK"
         }
       ]
     },
@@ -2810,21 +2790,6 @@
       "floodDirection": 60,
       "ebbDirection": 240,
       "events": [
-        {
-          "t": 1796396280000,
-          "value": 0,
-          "qualifier": "SLACK"
-        },
-        {
-          "t": 1796406660000,
-          "value": 6.434,
-          "qualifier": "EXTREMA_FLOOD"
-        },
-        {
-          "t": 1796416260000,
-          "value": 0,
-          "qualifier": "SLACK"
-        },
         {
           "t": 1796429340000,
           "value": 9.058,
@@ -2939,6 +2904,21 @@
           "t": 1796674740000,
           "value": 5.622,
           "qualifier": "EXTREMA_FLOOD"
+        },
+        {
+          "t": 1796683200000,
+          "value": 0,
+          "qualifier": "SLACK"
+        },
+        {
+          "t": 1796695500000,
+          "value": 8.421,
+          "qualifier": "EXTREMA_EBB"
+        },
+        {
+          "t": 1796707200000,
+          "value": 0,
+          "qualifier": "SLACK"
         }
       ]
     },
@@ -2951,11 +2931,6 @@
       "floodDirection": 100,
       "ebbDirection": 280,
       "events": [
-        {
-          "t": 1796406600000,
-          "value": 0,
-          "qualifier": "WEAK_AND_VARIABLE"
-        },
         {
           "t": 1796430120000,
           "value": 0.9,
@@ -3015,6 +2990,11 @@
           "t": 1796672880000,
           "value": 0,
           "qualifier": "WEAK_AND_VARIABLE"
+        },
+        {
+          "t": 1796696940000,
+          "value": 1.1,
+          "qualifier": "EXTREMA_EBB"
         }
       ]
     },
@@ -3027,21 +3007,6 @@
       "floodDirection": 180,
       "ebbDirection": 355,
       "events": [
-        {
-          "t": 1796399100000,
-          "value": 0,
-          "qualifier": "SLACK"
-        },
-        {
-          "t": 1796407680000,
-          "value": 1.644,
-          "qualifier": "EXTREMA_FLOOD"
-        },
-        {
-          "t": 1796416500000,
-          "value": 0,
-          "qualifier": "SLACK"
-        },
         {
           "t": 1796428980000,
           "value": 2.564,
@@ -3156,6 +3121,21 @@
           "t": 1796676240000,
           "value": 1.147,
           "qualifier": "EXTREMA_FLOOD"
+        },
+        {
+          "t": 1796683200000,
+          "value": 0,
+          "qualifier": "SLACK"
+        },
+        {
+          "t": 1796695920000,
+          "value": 2.453,
+          "qualifier": "EXTREMA_EBB"
+        },
+        {
+          "t": 1796709000000,
+          "value": 0,
+          "qualifier": "SLACK"
         }
       ]
     },
@@ -3168,21 +3148,6 @@
       "floodDirection": 220,
       "ebbDirection": 40,
       "events": [
-        {
-          "t": 1796395980000,
-          "value": 0,
-          "qualifier": "SLACK"
-        },
-        {
-          "t": 1796406120000,
-          "value": 2.403,
-          "qualifier": "EXTREMA_FLOOD"
-        },
-        {
-          "t": 1796415960000,
-          "value": 0,
-          "qualifier": "SLACK"
-        },
         {
           "t": 1796428740000,
           "value": 4.302,
@@ -3297,6 +3262,21 @@
           "t": 1796673840000,
           "value": 1.839,
           "qualifier": "EXTREMA_FLOOD"
+        },
+        {
+          "t": 1796681760000,
+          "value": 0,
+          "qualifier": "SLACK"
+        },
+        {
+          "t": 1796695260000,
+          "value": 4.636,
+          "qualifier": "EXTREMA_EBB"
+        },
+        {
+          "t": 1796706300000,
+          "value": 0,
+          "qualifier": "SLACK"
         }
       ]
     },
@@ -3309,26 +3289,6 @@
       "floodDirection": 355,
       "ebbDirection": 175,
       "events": [
-        {
-          "t": 1796390640000,
-          "value": 0,
-          "qualifier": "SLACK"
-        },
-        {
-          "t": 1796402880000,
-          "value": 8.423,
-          "qualifier": "EXTREMA_FLOOD"
-        },
-        {
-          "t": 1796414160000,
-          "value": 0,
-          "qualifier": "SLACK"
-        },
-        {
-          "t": 1796427060000,
-          "value": 10.438,
-          "qualifier": "EXTREMA_EBB"
-        },
         {
           "t": 1796440200000,
           "value": 0,
@@ -3438,6 +3398,21 @@
           "t": 1796669160000,
           "value": 8.359,
           "qualifier": "EXTREMA_FLOOD"
+        },
+        {
+          "t": 1796680320000,
+          "value": 0,
+          "qualifier": "SLACK"
+        },
+        {
+          "t": 1796694480000,
+          "value": 12.126,
+          "qualifier": "EXTREMA_EBB"
+        },
+        {
+          "t": 1796708160000,
+          "value": 0,
+          "qualifier": "SLACK"
         }
       ]
     },
@@ -3450,26 +3425,6 @@
       "floodDirection": 20,
       "ebbDirection": 200,
       "events": [
-        {
-          "t": 1796391300000,
-          "value": 1.178,
-          "qualifier": "EXTREMA_FLOOD"
-        },
-        {
-          "t": 1796401980000,
-          "value": 0,
-          "qualifier": "SLACK"
-        },
-        {
-          "t": 1796413380000,
-          "value": 1.711,
-          "qualifier": "EXTREMA_EBB"
-        },
-        {
-          "t": 1796427420000,
-          "value": 0,
-          "qualifier": "SLACK"
-        },
         {
           "t": 1796438340000,
           "value": 1.394,
@@ -3579,6 +3534,21 @@
           "t": 1796668800000,
           "value": 0,
           "qualifier": "SLACK"
+        },
+        {
+          "t": 1796680020000,
+          "value": 1.889,
+          "qualifier": "EXTREMA_EBB"
+        },
+        {
+          "t": 1796693640000,
+          "value": 0,
+          "qualifier": "SLACK"
+        },
+        {
+          "t": 1796705040000,
+          "value": 1.829,
+          "qualifier": "EXTREMA_FLOOD"
         }
       ]
     },
@@ -3591,21 +3561,6 @@
       "floodDirection": 10,
       "ebbDirection": 190,
       "events": [
-        {
-          "t": 1796395320000,
-          "value": 3.905,
-          "qualifier": "EXTREMA_FLOOD"
-        },
-        {
-          "t": 1796405700000,
-          "value": 0,
-          "qualifier": "SLACK"
-        },
-        {
-          "t": 1796418780000,
-          "value": 4.547,
-          "qualifier": "EXTREMA_EBB"
-        },
         {
           "t": 1796431140000,
           "value": 0,
@@ -3720,6 +3675,21 @@
           "t": 1796672700000,
           "value": 0,
           "qualifier": "SLACK"
+        },
+        {
+          "t": 1796686380000,
+          "value": 5.647,
+          "qualifier": "EXTREMA_EBB"
+        },
+        {
+          "t": 1796698680000,
+          "value": 0,
+          "qualifier": "SLACK"
+        },
+        {
+          "t": 1796710140000,
+          "value": 5.478,
+          "qualifier": "EXTREMA_FLOOD"
         }
       ]
     },
@@ -3732,21 +3702,6 @@
       "floodDirection": 140,
       "ebbDirection": 340,
       "events": [
-        {
-          "t": 1796396700000,
-          "value": 0,
-          "qualifier": "SLACK"
-        },
-        {
-          "t": 1796408100000,
-          "value": 4.968,
-          "qualifier": "EXTREMA_FLOOD"
-        },
-        {
-          "t": 1796417220000,
-          "value": 0,
-          "qualifier": "SLACK"
-        },
         {
           "t": 1796432520000,
           "value": 6.518,
@@ -3861,6 +3816,21 @@
           "t": 1796675220000,
           "value": 4.428,
           "qualifier": "EXTREMA_FLOOD"
+        },
+        {
+          "t": 1796684280000,
+          "value": 0,
+          "qualifier": "SLACK"
+        },
+        {
+          "t": 1796694060000,
+          "value": 6.257,
+          "qualifier": "EXTREMA_EBB"
+        },
+        {
+          "t": 1796707500000,
+          "value": 0,
+          "qualifier": "SLACK"
         }
       ]
     },
@@ -3873,21 +3843,6 @@
       "floodDirection": 154,
       "ebbDirection": 338,
       "events": [
-        {
-          "t": 1796395800000,
-          "value": 0,
-          "qualifier": "SLACK"
-        },
-        {
-          "t": 1796406780000,
-          "value": 3.849,
-          "qualifier": "EXTREMA_FLOOD"
-        },
-        {
-          "t": 1796418840000,
-          "value": 0,
-          "qualifier": "SLACK"
-        },
         {
           "t": 1796429460000,
           "value": 4.276,
@@ -4002,6 +3957,21 @@
           "t": 1796673660000,
           "value": 4.035,
           "qualifier": "EXTREMA_FLOOD"
+        },
+        {
+          "t": 1796685240000,
+          "value": 0,
+          "qualifier": "SLACK"
+        },
+        {
+          "t": 1796696160000,
+          "value": 4.568,
+          "qualifier": "EXTREMA_EBB"
+        },
+        {
+          "t": 1796712360000,
+          "value": 0,
+          "qualifier": "SLACK"
         }
       ]
     },
@@ -4014,16 +3984,6 @@
       "floodDirection": 290,
       "ebbDirection": 110,
       "events": [
-        {
-          "t": 1796400240000,
-          "value": 2.202,
-          "qualifier": "EXTREMA_FLOOD"
-        },
-        {
-          "t": 1796414280000,
-          "value": 0,
-          "qualifier": "SLACK"
-        },
         {
           "t": 1796434200000,
           "value": 5.476,
@@ -4103,6 +4063,11 @@
           "t": 1796673780000,
           "value": 0,
           "qualifier": "SLACK"
+        },
+        {
+          "t": 1796701440000,
+          "value": 7.14,
+          "qualifier": "EXTREMA_EBB"
         }
       ]
     }
@@ -4117,26 +4082,6 @@
       "floodDirection": 110,
       "ebbDirection": 290,
       "events": [
-        {
-          "t": 1796391060000,
-          "value": 0.5935999999999999,
-          "qualifier": "EXTREMA_EBB"
-        },
-        {
-          "t": 1796399520000,
-          "value": 0,
-          "qualifier": "SLACK"
-        },
-        {
-          "t": 1796408400000,
-          "value": 0.3661,
-          "qualifier": "EXTREMA_FLOOD"
-        },
-        {
-          "t": 1796416740000,
-          "value": 0,
-          "qualifier": "SLACK"
-        },
         {
           "t": 1796434020000,
           "value": 1.5280999999999998,
@@ -4221,6 +4166,16 @@
           "t": 1796662740000,
           "value": 0.7392,
           "qualifier": "EXTREMA_EBB"
+        },
+        {
+          "t": 1796677680000,
+          "value": 0,
+          "qualifier": "WEAK_AND_VARIABLE"
+        },
+        {
+          "t": 1796699220000,
+          "value": 1.554,
+          "qualifier": "EXTREMA_EBB"
         }
       ]
     },
@@ -4233,21 +4188,6 @@
       "floodDirection": 40,
       "ebbDirection": 220,
       "events": [
-        {
-          "t": 1796396700000,
-          "value": 0,
-          "qualifier": "SLACK"
-        },
-        {
-          "t": 1796406240000,
-          "value": 1.977,
-          "qualifier": "EXTREMA_FLOOD"
-        },
-        {
-          "t": 1796413500000,
-          "value": 0,
-          "qualifier": "SLACK"
-        },
         {
           "t": 1796429580000,
           "value": 3.6465,
@@ -4362,6 +4302,16 @@
           "t": 1796672940000,
           "value": 1.3935,
           "qualifier": "EXTREMA_FLOOD"
+        },
+        {
+          "t": 1796679180000,
+          "value": 0,
+          "qualifier": "SLACK"
+        },
+        {
+          "t": 1796693880000,
+          "value": 3.92775,
+          "qualifier": "EXTREMA_EBB"
         }
       ]
     },
@@ -4374,21 +4324,6 @@
       "floodDirection": 350,
       "ebbDirection": 170,
       "events": [
-        {
-          "t": 1796402700000,
-          "value": 0,
-          "qualifier": "SLACK"
-        },
-        {
-          "t": 1796412840000,
-          "value": 1.1862000000000001,
-          "qualifier": "EXTREMA_FLOOD"
-        },
-        {
-          "t": 1796423400000,
-          "value": 0,
-          "qualifier": "SLACK"
-        },
         {
           "t": 1796436480000,
           "value": 2.1879,
@@ -4503,6 +4438,16 @@
           "t": 1796679540000,
           "value": 0.8361000000000001,
           "qualifier": "EXTREMA_FLOOD"
+        },
+        {
+          "t": 1796693280000,
+          "value": 0,
+          "qualifier": "SLACK"
+        },
+        {
+          "t": 1796700780000,
+          "value": 2.35665,
+          "qualifier": "EXTREMA_EBB"
         }
       ],
       "notes": "+70 min to turn-to-ebb if preceding flood at Race Passage < 2.0 kt"
@@ -4516,21 +4461,6 @@
       "floodDirection": 330,
       "ebbDirection": 150,
       "events": [
-        {
-          "t": 1796401200000,
-          "value": 0,
-          "qualifier": "SLACK"
-        },
-        {
-          "t": 1796412540000,
-          "value": 0.9226,
-          "qualifier": "EXTREMA_FLOOD"
-        },
-        {
-          "t": 1796419800000,
-          "value": 0,
-          "qualifier": "SLACK"
-        },
         {
           "t": 1796432880000,
           "value": 1.4586,
@@ -4645,6 +4575,16 @@
           "t": 1796679240000,
           "value": 0.6503,
           "qualifier": "EXTREMA_FLOOD"
+        },
+        {
+          "t": 1796685480000,
+          "value": 0,
+          "qualifier": "SLACK"
+        },
+        {
+          "t": 1796697180000,
+          "value": 1.5711,
+          "qualifier": "EXTREMA_EBB"
         }
       ]
     },
@@ -4657,21 +4597,6 @@
       "floodDirection": 330,
       "ebbDirection": 150,
       "events": [
-        {
-          "t": 1796403600000,
-          "value": 0,
-          "qualifier": "SLACK"
-        },
-        {
-          "t": 1796412240000,
-          "value": 0.659,
-          "qualifier": "EXTREMA_FLOOD"
-        },
-        {
-          "t": 1796419500000,
-          "value": 0,
-          "qualifier": "SLACK"
-        },
         {
           "t": 1796436180000,
           "value": 0.9724,
@@ -4786,6 +4711,16 @@
           "t": 1796678940000,
           "value": 0.4645,
           "qualifier": "EXTREMA_FLOOD"
+        },
+        {
+          "t": 1796685180000,
+          "value": 0,
+          "qualifier": "SLACK"
+        },
+        {
+          "t": 1796700480000,
+          "value": 1.0474,
+          "qualifier": "EXTREMA_EBB"
         }
       ]
     },
@@ -4798,21 +4733,6 @@
       "floodDirection": 70,
       "ebbDirection": 250,
       "events": [
-        {
-          "t": 1796401200000,
-          "value": 0,
-          "qualifier": "SLACK"
-        },
-        {
-          "t": 1796411340000,
-          "value": 1.318,
-          "qualifier": "EXTREMA_FLOOD"
-        },
-        {
-          "t": 1796418000000,
-          "value": 0,
-          "qualifier": "SLACK"
-        },
         {
           "t": 1796434680000,
           "value": 1.9448,
@@ -4927,6 +4847,16 @@
           "t": 1796678040000,
           "value": 0.929,
           "qualifier": "EXTREMA_FLOOD"
+        },
+        {
+          "t": 1796683680000,
+          "value": 0,
+          "qualifier": "SLACK"
+        },
+        {
+          "t": 1796698980000,
+          "value": 2.0948,
+          "qualifier": "EXTREMA_EBB"
         }
       ]
     },
@@ -4939,21 +4869,6 @@
       "floodDirection": 320,
       "ebbDirection": 140,
       "events": [
-        {
-          "t": 1796399700000,
-          "value": 0,
-          "qualifier": "SLACK"
-        },
-        {
-          "t": 1796410140000,
-          "value": 0.39540000000000003,
-          "qualifier": "EXTREMA_FLOOD"
-        },
-        {
-          "t": 1796417400000,
-          "value": 0,
-          "qualifier": "SLACK"
-        },
         {
           "t": 1796433180000,
           "value": 0.7293,
@@ -5068,6 +4983,16 @@
           "t": 1796676840000,
           "value": 0.2787,
           "qualifier": "EXTREMA_FLOOD"
+        },
+        {
+          "t": 1796683080000,
+          "value": 0,
+          "qualifier": "SLACK"
+        },
+        {
+          "t": 1796697480000,
+          "value": 0.78555,
+          "qualifier": "EXTREMA_EBB"
         }
       ]
     },
@@ -5080,21 +5005,6 @@
       "floodDirection": 315,
       "ebbDirection": 135,
       "events": [
-        {
-          "t": 1796396820000,
-          "value": 0,
-          "qualifier": "SLACK"
-        },
-        {
-          "t": 1796404920000,
-          "value": 1.0635,
-          "qualifier": "EXTREMA_FLOOD"
-        },
-        {
-          "t": 1796413560000,
-          "value": 0,
-          "qualifier": "SLACK"
-        },
         {
           "t": 1796428260000,
           "value": 2.4695000000000005,
@@ -5209,6 +5119,16 @@
           "t": 1796673000000,
           "value": 0.5445,
           "qualifier": "EXTREMA_FLOOD"
+        },
+        {
+          "t": 1796679060000,
+          "value": 0,
+          "qualifier": "SLACK"
+        },
+        {
+          "t": 1796694480000,
+          "value": 2.38095,
+          "qualifier": "EXTREMA_EBB"
         }
       ]
     },
@@ -5221,21 +5141,6 @@
       "floodDirection": 55,
       "ebbDirection": 235,
       "events": [
-        {
-          "t": 1796396820000,
-          "value": 0,
-          "qualifier": "SLACK"
-        },
-        {
-          "t": 1796404920000,
-          "value": 2.127,
-          "qualifier": "EXTREMA_FLOOD"
-        },
-        {
-          "t": 1796413560000,
-          "value": 0,
-          "qualifier": "SLACK"
-        },
         {
           "t": 1796428260000,
           "value": 4.49,
@@ -5350,6 +5255,16 @@
           "t": 1796673000000,
           "value": 1.089,
           "qualifier": "EXTREMA_FLOOD"
+        },
+        {
+          "t": 1796679060000,
+          "value": 0,
+          "qualifier": "SLACK"
+        },
+        {
+          "t": 1796694480000,
+          "value": 4.329,
+          "qualifier": "EXTREMA_EBB"
         }
       ]
     },
@@ -5362,21 +5277,6 @@
       "floodDirection": 0,
       "ebbDirection": 180,
       "events": [
-        {
-          "t": 1796399220000,
-          "value": 0,
-          "qualifier": "SLACK"
-        },
-        {
-          "t": 1796408820000,
-          "value": 3,
-          "qualifier": "EXTREMA_FLOOD"
-        },
-        {
-          "t": 1796414160000,
-          "value": 0,
-          "qualifier": "SLACK"
-        },
         {
           "t": 1796427960000,
           "value": 3,
@@ -5491,6 +5391,16 @@
           "t": 1796676900000,
           "value": 3,
           "qualifier": "EXTREMA_FLOOD"
+        },
+        {
+          "t": 1796679660000,
+          "value": 0,
+          "qualifier": "SLACK"
+        },
+        {
+          "t": 1796694180000,
+          "value": 3,
+          "qualifier": "EXTREMA_EBB"
         }
       ]
     },
@@ -5503,26 +5413,6 @@
       "floodDirection": 295,
       "ebbDirection": 115,
       "events": [
-        {
-          "t": 1796394840000,
-          "value": 0,
-          "qualifier": "SLACK"
-        },
-        {
-          "t": 1796406480000,
-          "value": 2.188,
-          "qualifier": "EXTREMA_FLOOD"
-        },
-        {
-          "t": 1796416200000,
-          "value": 0,
-          "qualifier": "SLACK"
-        },
-        {
-          "t": 1796429160000,
-          "value": 3.3676500000000003,
-          "qualifier": "EXTREMA_EBB"
-        },
         {
           "t": 1796439780000,
           "value": 0,
@@ -5632,6 +5522,16 @@
           "t": 1796673540000,
           "value": 1.762,
           "qualifier": "EXTREMA_FLOOD"
+        },
+        {
+          "t": 1796683020000,
+          "value": 0,
+          "qualifier": "SLACK"
+        },
+        {
+          "t": 1796695380000,
+          "value": 3.17845,
+          "qualifier": "EXTREMA_EBB"
         }
       ]
     },
@@ -5644,31 +5544,6 @@
       "floodDirection": 50,
       "ebbDirection": 230,
       "events": [
-        {
-          "t": 1796391180000,
-          "value": 0,
-          "qualifier": "SLACK"
-        },
-        {
-          "t": 1796398020000,
-          "value": 0.5086,
-          "qualifier": "EXTREMA_EBB"
-        },
-        {
-          "t": 1796403900000,
-          "value": 0,
-          "qualifier": "SLACK"
-        },
-        {
-          "t": 1796416140000,
-          "value": 1.7156,
-          "qualifier": "EXTREMA_FLOOD"
-        },
-        {
-          "t": 1796426880000,
-          "value": 0,
-          "qualifier": "SLACK"
-        },
         {
           "t": 1796446680000,
           "value": 2.4536000000000002,
@@ -5773,6 +5648,26 @@
           "t": 1796667780000,
           "value": 0.6158000000000001,
           "qualifier": "EXTREMA_EBB"
+        },
+        {
+          "t": 1796674680000,
+          "value": 0,
+          "qualifier": "SLACK"
+        },
+        {
+          "t": 1796683140000,
+          "value": 0.8402,
+          "qualifier": "EXTREMA_FLOOD"
+        },
+        {
+          "t": 1796689140000,
+          "value": 0,
+          "qualifier": "SLACK"
+        },
+        {
+          "t": 1796712960000,
+          "value": 2.3346,
+          "qualifier": "EXTREMA_EBB"
         }
       ]
     },
@@ -5785,21 +5680,6 @@
       "floodDirection": 140,
       "ebbDirection": 320,
       "events": [
-        {
-          "t": 1796395320000,
-          "value": 0,
-          "qualifier": "SLACK"
-        },
-        {
-          "t": 1796405220000,
-          "value": 11,
-          "qualifier": "EXTREMA_FLOOD"
-        },
-        {
-          "t": 1796415180000,
-          "value": 0,
-          "qualifier": "SLACK"
-        },
         {
           "t": 1796428080000,
           "value": 11,
@@ -5914,6 +5794,16 @@
           "t": 1796673480000,
           "value": 11,
           "qualifier": "EXTREMA_FLOOD"
+        },
+        {
+          "t": 1796682720000,
+          "value": 0,
+          "qualifier": "SLACK"
+        },
+        {
+          "t": 1796695620000,
+          "value": 11,
+          "qualifier": "EXTREMA_EBB"
         }
       ]
     },
@@ -5926,21 +5816,6 @@
       "floodDirection": 130,
       "ebbDirection": 310,
       "events": [
-        {
-          "t": 1796393520000,
-          "value": 0,
-          "qualifier": "SLACK"
-        },
-        {
-          "t": 1796403420000,
-          "value": 7,
-          "qualifier": "EXTREMA_FLOOD"
-        },
-        {
-          "t": 1796412780000,
-          "value": 0,
-          "qualifier": "SLACK"
-        },
         {
           "t": 1796425680000,
           "value": 7,
@@ -6055,6 +5930,16 @@
           "t": 1796671680000,
           "value": 7,
           "qualifier": "EXTREMA_FLOOD"
+        },
+        {
+          "t": 1796680320000,
+          "value": 0,
+          "qualifier": "SLACK"
+        },
+        {
+          "t": 1796693220000,
+          "value": 7,
+          "qualifier": "EXTREMA_EBB"
         }
       ]
     },
@@ -6067,21 +5952,6 @@
       "floodDirection": 355,
       "ebbDirection": 175,
       "events": [
-        {
-          "t": 1796397420000,
-          "value": 0,
-          "qualifier": "SLACK"
-        },
-        {
-          "t": 1796407320000,
-          "value": 5,
-          "qualifier": "EXTREMA_FLOOD"
-        },
-        {
-          "t": 1796414880000,
-          "value": 0,
-          "qualifier": "SLACK"
-        },
         {
           "t": 1796427780000,
           "value": 5,
@@ -6196,6 +6066,16 @@
           "t": 1796675580000,
           "value": 5,
           "qualifier": "EXTREMA_FLOOD"
+        },
+        {
+          "t": 1796682420000,
+          "value": 0,
+          "qualifier": "SLACK"
+        },
+        {
+          "t": 1796695320000,
+          "value": 5,
+          "qualifier": "EXTREMA_EBB"
         }
       ]
     },
@@ -6208,21 +6088,6 @@
       "floodDirection": 135,
       "ebbDirection": 315,
       "events": [
-        {
-          "t": 1796392020000,
-          "value": 0,
-          "qualifier": "SLACK"
-        },
-        {
-          "t": 1796401920000,
-          "value": 7,
-          "qualifier": "EXTREMA_FLOOD"
-        },
-        {
-          "t": 1796412480000,
-          "value": 0,
-          "qualifier": "SLACK"
-        },
         {
           "t": 1796425380000,
           "value": 7,
@@ -6337,6 +6202,16 @@
           "t": 1796670180000,
           "value": 7,
           "qualifier": "EXTREMA_FLOOD"
+        },
+        {
+          "t": 1796680020000,
+          "value": 0,
+          "qualifier": "SLACK"
+        },
+        {
+          "t": 1796692920000,
+          "value": 7,
+          "qualifier": "EXTREMA_EBB"
         }
       ]
     },
@@ -6349,21 +6224,6 @@
       "floodDirection": 90,
       "ebbDirection": 270,
       "events": [
-        {
-          "t": 1796393520000,
-          "value": 0,
-          "qualifier": "SLACK"
-        },
-        {
-          "t": 1796403420000,
-          "value": 5,
-          "qualifier": "EXTREMA_FLOOD"
-        },
-        {
-          "t": 1796415780000,
-          "value": 0,
-          "qualifier": "SLACK"
-        },
         {
           "t": 1796428680000,
           "value": 5,
@@ -6478,6 +6338,16 @@
           "t": 1796671680000,
           "value": 5,
           "qualifier": "EXTREMA_FLOOD"
+        },
+        {
+          "t": 1796683320000,
+          "value": 0,
+          "qualifier": "SLACK"
+        },
+        {
+          "t": 1796696220000,
+          "value": 5,
+          "qualifier": "EXTREMA_EBB"
         }
       ]
     },
@@ -6490,21 +6360,6 @@
       "floodDirection": 180,
       "ebbDirection": 0,
       "events": [
-        {
-          "t": 1796397780000,
-          "value": 0,
-          "qualifier": "SLACK"
-        },
-        {
-          "t": 1796408700000,
-          "value": 10,
-          "qualifier": "EXTREMA_FLOOD"
-        },
-        {
-          "t": 1796417760000,
-          "value": 0,
-          "qualifier": "SLACK"
-        },
         {
           "t": 1796430000000,
           "value": 8,
@@ -6619,6 +6474,16 @@
           "t": 1796676660000,
           "value": 10,
           "qualifier": "EXTREMA_FLOOD"
+        },
+        {
+          "t": 1796684700000,
+          "value": 0,
+          "qualifier": "SLACK"
+        },
+        {
+          "t": 1796696400000,
+          "value": 8,
+          "qualifier": "EXTREMA_EBB"
         }
       ]
     },
@@ -6631,11 +6496,6 @@
       "floodDirection": 90,
       "ebbDirection": 270,
       "events": [
-        {
-          "t": 1796412300000,
-          "value": 0,
-          "qualifier": "WEAK_AND_VARIABLE"
-        },
         {
           "t": 1796431320000,
           "value": 1.4849999999999999,
@@ -6690,6 +6550,16 @@
           "t": 1796654700000,
           "value": 1.32,
           "qualifier": "EXTREMA_EBB"
+        },
+        {
+          "t": 1796678580000,
+          "value": 0,
+          "qualifier": "WEAK_AND_VARIABLE"
+        },
+        {
+          "t": 1796698140000,
+          "value": 1.815,
+          "qualifier": "EXTREMA_EBB"
         }
       ]
     },
@@ -6702,11 +6572,6 @@
       "floodDirection": 110,
       "ebbDirection": 290,
       "events": [
-        {
-          "t": 1796414100000,
-          "value": 6,
-          "qualifier": "WEAK_AND_VARIABLE"
-        },
         {
           "t": 1796431320000,
           "value": 6,
@@ -6761,6 +6626,16 @@
           "t": 1796654700000,
           "value": 6,
           "qualifier": "EXTREMA_EBB"
+        },
+        {
+          "t": 1796680380000,
+          "value": 6,
+          "qualifier": "WEAK_AND_VARIABLE"
+        },
+        {
+          "t": 1796698140000,
+          "value": 6,
+          "qualifier": "EXTREMA_EBB"
         }
       ]
     },
@@ -6773,11 +6648,6 @@
       "floodDirection": 65,
       "ebbDirection": 245,
       "events": [
-        {
-          "t": 1796409600000,
-          "value": 5,
-          "qualifier": "WEAK_AND_VARIABLE"
-        },
         {
           "t": 1796431320000,
           "value": 5,
@@ -6832,6 +6702,16 @@
           "t": 1796654700000,
           "value": 5,
           "qualifier": "EXTREMA_EBB"
+        },
+        {
+          "t": 1796675880000,
+          "value": 5,
+          "qualifier": "WEAK_AND_VARIABLE"
+        },
+        {
+          "t": 1796698140000,
+          "value": 5,
+          "qualifier": "EXTREMA_EBB"
         }
       ]
     },
@@ -6844,11 +6724,6 @@
       "floodDirection": 90,
       "ebbDirection": 270,
       "events": [
-        {
-          "t": 1796400600000,
-          "value": 0,
-          "qualifier": "WEAK_AND_VARIABLE"
-        },
         {
           "t": 1796424120000,
           "value": 0.45,
@@ -6903,6 +6778,16 @@
           "t": 1796647500000,
           "value": 0.4,
           "qualifier": "EXTREMA_EBB"
+        },
+        {
+          "t": 1796666880000,
+          "value": 0,
+          "qualifier": "WEAK_AND_VARIABLE"
+        },
+        {
+          "t": 1796690940000,
+          "value": 0.55,
+          "qualifier": "EXTREMA_EBB"
         }
       ]
     },
@@ -6915,11 +6800,6 @@
       "floodDirection": 90,
       "ebbDirection": 270,
       "events": [
-        {
-          "t": 1796406600000,
-          "value": 0,
-          "qualifier": "WEAK_AND_VARIABLE"
-        },
         {
           "t": 1796429520000,
           "value": 0.855,
@@ -6974,6 +6854,16 @@
           "t": 1796652900000,
           "value": 0.76,
           "qualifier": "EXTREMA_EBB"
+        },
+        {
+          "t": 1796672880000,
+          "value": 0,
+          "qualifier": "WEAK_AND_VARIABLE"
+        },
+        {
+          "t": 1796696340000,
+          "value": 1.045,
+          "qualifier": "EXTREMA_EBB"
         }
       ]
     },
@@ -6986,11 +6876,6 @@
       "floodDirection": 135,
       "ebbDirection": 315,
       "events": [
-        {
-          "t": 1796406600000,
-          "value": 1,
-          "qualifier": "WEAK_AND_VARIABLE"
-        },
         {
           "t": 1796423220000,
           "value": 1,
@@ -7045,6 +6930,16 @@
           "t": 1796646600000,
           "value": 1,
           "qualifier": "EXTREMA_EBB"
+        },
+        {
+          "t": 1796672880000,
+          "value": 1,
+          "qualifier": "WEAK_AND_VARIABLE"
+        },
+        {
+          "t": 1796690040000,
+          "value": 1,
+          "qualifier": "EXTREMA_EBB"
         }
       ]
     },
@@ -7057,11 +6952,6 @@
       "floodDirection": 115,
       "ebbDirection": 295,
       "events": [
-        {
-          "t": 1796402700000,
-          "value": 1.5,
-          "qualifier": "WEAK_AND_VARIABLE"
-        },
         {
           "t": 1796423220000,
           "value": 1.5,
@@ -7116,6 +7006,16 @@
           "t": 1796646600000,
           "value": 1.5,
           "qualifier": "EXTREMA_EBB"
+        },
+        {
+          "t": 1796668980000,
+          "value": 1.5,
+          "qualifier": "WEAK_AND_VARIABLE"
+        },
+        {
+          "t": 1796690040000,
+          "value": 1.5,
+          "qualifier": "EXTREMA_EBB"
         }
       ]
     },
@@ -7128,26 +7028,6 @@
       "floodDirection": 120,
       "ebbDirection": 300,
       "events": [
-        {
-          "t": 1796407740000,
-          "value": 0,
-          "qualifier": "SLACK"
-        },
-        {
-          "t": 1796416380000,
-          "value": 4.632650000000001,
-          "qualifier": "EXTREMA_FLOOD"
-        },
-        {
-          "t": 1796422260000,
-          "value": 0,
-          "qualifier": "SLACK"
-        },
-        {
-          "t": 1796436660000,
-          "value": 6.2628,
-          "qualifier": "EXTREMA_EBB"
-        },
         {
           "t": 1796457300000,
           "value": 0,
@@ -7257,6 +7137,16 @@
           "t": 1796682660000,
           "value": 4.59745,
           "qualifier": "EXTREMA_FLOOD"
+        },
+        {
+          "t": 1796688420000,
+          "value": 0,
+          "qualifier": "SLACK"
+        },
+        {
+          "t": 1796704080000,
+          "value": 7.275599999999999,
+          "qualifier": "EXTREMA_EBB"
         }
       ]
     },
@@ -7269,26 +7159,6 @@
       "floodDirection": 100,
       "ebbDirection": 280,
       "events": [
-        {
-          "t": 1796392140000,
-          "value": 0,
-          "qualifier": "SLACK"
-        },
-        {
-          "t": 1796402880000,
-          "value": 3.3692,
-          "qualifier": "EXTREMA_FLOOD"
-        },
-        {
-          "t": 1796415960000,
-          "value": 0,
-          "qualifier": "SLACK"
-        },
-        {
-          "t": 1796427060000,
-          "value": 3.1314,
-          "qualifier": "EXTREMA_EBB"
-        },
         {
           "t": 1796441700000,
           "value": 0,
@@ -7398,6 +7268,16 @@
           "t": 1796669160000,
           "value": 3.3436000000000003,
           "qualifier": "EXTREMA_FLOOD"
+        },
+        {
+          "t": 1796682120000,
+          "value": 0,
+          "qualifier": "SLACK"
+        },
+        {
+          "t": 1796694480000,
+          "value": 3.6377999999999995,
+          "qualifier": "EXTREMA_EBB"
         }
       ]
     },
@@ -7410,26 +7290,6 @@
       "floodDirection": 5,
       "ebbDirection": 185,
       "events": [
-        {
-          "t": 1796390040000,
-          "value": 0,
-          "qualifier": "SLACK"
-        },
-        {
-          "t": 1796402280000,
-          "value": 3.3692,
-          "qualifier": "EXTREMA_FLOOD"
-        },
-        {
-          "t": 1796413560000,
-          "value": 0,
-          "qualifier": "SLACK"
-        },
-        {
-          "t": 1796426460000,
-          "value": 4.1752,
-          "qualifier": "EXTREMA_EBB"
-        },
         {
           "t": 1796439600000,
           "value": 0,
@@ -7539,6 +7399,16 @@
           "t": 1796668560000,
           "value": 3.3436000000000003,
           "qualifier": "EXTREMA_FLOOD"
+        },
+        {
+          "t": 1796679720000,
+          "value": 0,
+          "qualifier": "SLACK"
+        },
+        {
+          "t": 1796693880000,
+          "value": 4.8504000000000005,
+          "qualifier": "EXTREMA_EBB"
         }
       ]
     },
@@ -7551,26 +7421,6 @@
       "floodDirection": 80,
       "ebbDirection": 260,
       "events": [
-        {
-          "t": 1796390040000,
-          "value": 0,
-          "qualifier": "SLACK"
-        },
-        {
-          "t": 1796402280000,
-          "value": 4.2115,
-          "qualifier": "EXTREMA_FLOOD"
-        },
-        {
-          "t": 1796413560000,
-          "value": 0,
-          "qualifier": "SLACK"
-        },
-        {
-          "t": 1796426460000,
-          "value": 6.2628,
-          "qualifier": "EXTREMA_EBB"
-        },
         {
           "t": 1796439600000,
           "value": 0,
@@ -7680,6 +7530,16 @@
           "t": 1796668560000,
           "value": 4.1795,
           "qualifier": "EXTREMA_FLOOD"
+        },
+        {
+          "t": 1796679720000,
+          "value": 0,
+          "qualifier": "SLACK"
+        },
+        {
+          "t": 1796693880000,
+          "value": 7.275599999999999,
+          "qualifier": "EXTREMA_EBB"
         }
       ]
     }
