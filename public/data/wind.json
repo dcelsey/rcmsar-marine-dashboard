@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-10T16:45:55.355Z",
+  "generated_at": "2026-12-10T17:01:29.053Z",
   "sources": [
     "msc-geomet-swob-realtime",
     "noaa-ndbc"
   ],
-  "degraded": false,
-  "station_count": 88,
+  "degraded": true,
+  "station_count": 83,
   "stations": [
     {
       "id": "swob:1015630",
@@ -722,23 +722,6 @@
       "quality": "ok"
     },
     {
-      "id": "swob:1108395",
-      "source": "swob",
-      "name": "Vancouver International",
-      "lat": 49.1947,
-      "lon": -123.184,
-      "elevation_m": 4,
-      "obs_time": "2026-12-10T16:00:00.000Z",
-      "cadence_min": 41,
-      "wind_dir_deg": 142,
-      "wind_speed_kmh": 28,
-      "wind_gust_kmh": null,
-      "wind_speed_kn": 15,
-      "wind_gust_kn": null,
-      "stale": false,
-      "quality": "ok"
-    },
-    {
       "id": "swob:1048899",
       "source": "swob",
       "name": "Whistler",
@@ -854,23 +837,6 @@
       "wind_gust_kmh": 42,
       "wind_speed_kn": 11.7,
       "wind_gust_kn": 22.6,
-      "stale": false,
-      "quality": "ok"
-    },
-    {
-      "id": "swob:1026271",
-      "source": "swob",
-      "name": "Port Hardy",
-      "lat": 50.6806,
-      "lon": -127.367,
-      "elevation_m": 21.6,
-      "obs_time": "2026-12-10T16:00:00.000Z",
-      "cadence_min": 44,
-      "wind_dir_deg": 240,
-      "wind_speed_kmh": 7,
-      "wind_gust_kmh": null,
-      "wind_speed_kn": 3.7,
-      "wind_gust_kn": null,
       "stale": false,
       "quality": "ok"
     },
@@ -1096,23 +1062,6 @@
       "quality": "ok"
     },
     {
-      "id": "swob:1057052",
-      "source": "swob",
-      "name": "Sandspit",
-      "lat": 53.2543,
-      "lon": -131.814,
-      "elevation_m": 6.4,
-      "obs_time": "2026-12-10T16:00:00.000Z",
-      "cadence_min": 30,
-      "wind_dir_deg": 251,
-      "wind_speed_kmh": 18,
-      "wind_gust_kmh": null,
-      "wind_speed_kn": 9.9,
-      "wind_gust_kn": null,
-      "stale": false,
-      "quality": "ok"
-    },
-    {
       "id": "swob:1022795",
       "source": "swob",
       "name": "FANNY ISLAND",
@@ -1194,23 +1143,6 @@
       "wind_gust_kmh": 60,
       "wind_speed_kn": 28.3,
       "wind_gust_kn": 32.6,
-      "stale": false,
-      "quality": "ok"
-    },
-    {
-      "id": "swob:1021830",
-      "source": "swob",
-      "name": "Comox",
-      "lat": 49.71,
-      "lon": -124.89,
-      "elevation_m": 26,
-      "obs_time": "2026-12-10T16:00:00.000Z",
-      "cadence_min": 19,
-      "wind_dir_deg": 350,
-      "wind_speed_kmh": 28,
-      "wind_gust_kmh": null,
-      "wind_speed_kn": 15,
-      "wind_gust_kn": null,
       "stale": false,
       "quality": "ok"
     },
@@ -1381,23 +1313,6 @@
       "wind_gust_kmh": 36,
       "wind_speed_kn": 16.3,
       "wind_gust_kn": 19.4,
-      "stale": false,
-      "quality": "ok"
-    },
-    {
-      "id": "swob:1106200",
-      "source": "swob",
-      "name": "POINT ATKINSON",
-      "lat": 49.330352,
-      "lon": -123.264704,
-      "elevation_m": 15,
-      "obs_time": "2026-12-10T15:52:00.000Z",
-      "cadence_min": 1,
-      "wind_dir_deg": 101,
-      "wind_speed_kmh": 34,
-      "wind_gust_kmh": 42,
-      "wind_speed_kn": 18.3,
-      "wind_gust_kn": 22.6,
       "stale": false,
       "quality": "ok"
     },
