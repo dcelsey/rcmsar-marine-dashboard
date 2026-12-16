@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-16T23:30:52.828Z",
+  "generated_at": "2026-12-16T23:46:29.704Z",
   "sources": [
     "msc-geomet-swob-realtime",
     "noaa-ndbc"
   ],
-  "degraded": false,
-  "station_count": 89,
+  "degraded": true,
+  "station_count": 87,
   "stations": [
     {
       "id": "swob:1016943",
@@ -1382,40 +1382,6 @@
       "wind_speed_kn": 16.1,
       "wind_gust_kn": 19.6,
       "stale": false,
-      "quality": "ok"
-    },
-    {
-      "id": "swob:1062251",
-      "source": "swob",
-      "name": "CUMSHEWA ISLAND",
-      "lat": 53.0303,
-      "lon": -131.6014,
-      "elevation_m": 17.8,
-      "obs_time": "2026-12-16T22:00:00.000Z",
-      "cadence_min": null,
-      "wind_dir_deg": 173,
-      "wind_speed_kmh": 18,
-      "wind_gust_kmh": 24,
-      "wind_speed_kn": 9.8,
-      "wind_gust_kn": 12.7,
-      "stale": true,
-      "quality": "ok"
-    },
-    {
-      "id": "swob:1054222",
-      "source": "swob",
-      "name": "KINDAKUN ROCKS (AUT)",
-      "lat": 53.3156,
-      "lon": -132.772,
-      "elevation_m": 15.15,
-      "obs_time": "2026-12-16T22:00:00.000Z",
-      "cadence_min": 60,
-      "wind_dir_deg": 78,
-      "wind_speed_kmh": 29,
-      "wind_gust_kmh": 17870,
-      "wind_speed_kn": 15.7,
-      "wind_gust_kn": 9649.2,
-      "stale": true,
       "quality": "ok"
     },
     {
