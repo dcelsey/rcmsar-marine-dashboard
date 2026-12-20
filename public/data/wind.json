@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-20T16:46:44.228Z",
+  "generated_at": "2026-12-20T17:01:51.285Z",
   "sources": [
     "msc-geomet-swob-realtime",
     "noaa-ndbc"
   ],
   "degraded": true,
-  "station_count": 88,
+  "station_count": 86,
   "stations": [
     {
       "id": "swob:1018598",
@@ -824,23 +824,6 @@
       "quality": "ok"
     },
     {
-      "id": "swob:1025369",
-      "source": "swob",
-      "name": "Nanaimo",
-      "lat": 49.0545,
-      "lon": -123.87,
-      "elevation_m": 28,
-      "obs_time": "2026-12-20T16:00:00.000Z",
-      "cadence_min": 24,
-      "wind_dir_deg": 299,
-      "wind_speed_kmh": 4,
-      "wind_gust_kmh": null,
-      "wind_speed_kn": 2.3,
-      "wind_gust_kn": null,
-      "stale": false,
-      "quality": "ok"
-    },
-    {
       "id": "swob:110617P",
       "source": "swob",
       "name": "Pitt Meadows",
@@ -1142,23 +1125,6 @@
       "wind_speed_kmh": 11,
       "wind_gust_kmh": null,
       "wind_speed_kn": 6,
-      "wind_gust_kn": null,
-      "stale": false,
-      "quality": "ok"
-    },
-    {
-      "id": "swob:1096629",
-      "source": "swob",
-      "name": "Quesnel",
-      "lat": 53.0261,
-      "lon": -122.51,
-      "elevation_m": 545,
-      "obs_time": "2026-12-20T16:00:00.000Z",
-      "cadence_min": 2,
-      "wind_dir_deg": 149,
-      "wind_speed_kmh": 5,
-      "wind_gust_kmh": null,
-      "wind_speed_kn": 2.9,
       "wind_gust_kn": null,
       "stale": false,
       "quality": "ok"
