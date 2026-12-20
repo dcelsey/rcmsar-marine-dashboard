@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-20T13:16:42.678Z",
+  "generated_at": "2026-12-20T13:31:39.268Z",
   "sources": [
     "msc-geomet-swob-realtime",
     "noaa-ndbc"
   ],
   "degraded": true,
-  "station_count": 38,
+  "station_count": 37,
   "stations": [
     {
       "id": "swob:1091174",
@@ -535,23 +535,6 @@
       "quality": "ok"
     },
     {
-      "id": "swob:1100031",
-      "source": "swob",
-      "name": "Abbotsford",
-      "lat": 49.0253,
-      "lon": -122.36,
-      "elevation_m": 59.1,
-      "obs_time": "2026-12-20T12:24:00.000Z",
-      "cadence_min": 42,
-      "wind_dir_deg": 14,
-      "wind_speed_kmh": 11,
-      "wind_gust_kmh": null,
-      "wind_speed_kn": 6,
-      "wind_gust_kn": null,
-      "stale": false,
-      "quality": "ok"
-    },
-    {
       "id": "ndbc:46146",
       "source": "ndbc",
       "name": "Halibut Bank",
@@ -592,14 +575,14 @@
       "lat": 48.84,
       "lon": -125.99,
       "elevation_m": 0,
-      "obs_time": "2026-12-20T12:00:00Z",
+      "obs_time": "2026-12-20T13:00:00Z",
       "cadence_min": 60,
-      "wind_dir_deg": 100,
-      "wind_speed_kmh": 18,
-      "wind_gust_kmh": 29,
-      "wind_speed_kn": 9.7,
-      "wind_gust_kn": 15.6,
-      "stale": true,
+      "wind_dir_deg": 80,
+      "wind_speed_kmh": 14,
+      "wind_gust_kmh": 18,
+      "wind_speed_kn": 7.8,
+      "wind_gust_kn": 9.7,
+      "stale": false,
       "quality": "ok"
     },
     {
@@ -626,14 +609,14 @@
       "lat": 51.38,
       "lon": -128.77,
       "elevation_m": 0,
-      "obs_time": "2026-12-20T12:00:00Z",
+      "obs_time": "2026-12-20T13:00:00Z",
       "cadence_min": 60,
-      "wind_dir_deg": 200,
-      "wind_speed_kmh": 22,
-      "wind_gust_kmh": 43,
-      "wind_speed_kn": 11.7,
-      "wind_gust_kn": 23.3,
-      "stale": true,
+      "wind_dir_deg": 160,
+      "wind_speed_kmh": 14,
+      "wind_gust_kmh": 18,
+      "wind_speed_kn": 7.8,
+      "wind_gust_kn": 9.7,
+      "stale": false,
       "quality": "ok"
     },
     {
