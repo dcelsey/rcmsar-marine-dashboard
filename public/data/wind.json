@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-20T13:46:44.891Z",
+  "generated_at": "2026-12-20T14:01:38.605Z",
   "sources": [
     "msc-geomet-swob-realtime",
     "noaa-ndbc"
   ],
   "degraded": true,
-  "station_count": 88,
+  "station_count": 86,
   "stations": [
     {
       "id": "swob:1108824",
@@ -756,23 +756,6 @@
       "quality": "ok"
     },
     {
-      "id": "swob:1025369",
-      "source": "swob",
-      "name": "Nanaimo",
-      "lat": 49.0545,
-      "lon": -123.87,
-      "elevation_m": 28,
-      "obs_time": "2026-12-20T13:00:00.000Z",
-      "cadence_min": null,
-      "wind_dir_deg": 268,
-      "wind_speed_kmh": 8,
-      "wind_gust_kmh": null,
-      "wind_speed_kn": 4.5,
-      "wind_gust_kn": null,
-      "stale": false,
-      "quality": "ok"
-    },
-    {
       "id": "swob:1096439",
       "source": "swob",
       "name": "Prince George",
@@ -1109,23 +1092,6 @@
       "wind_gust_kmh": 27,
       "wind_speed_kn": 10.5,
       "wind_gust_kn": 14.3,
-      "stale": false,
-      "quality": "ok"
-    },
-    {
-      "id": "swob:1026271",
-      "source": "swob",
-      "name": "Port Hardy",
-      "lat": 50.6806,
-      "lon": -127.367,
-      "elevation_m": 21.6,
-      "obs_time": "2026-12-20T13:00:00.000Z",
-      "cadence_min": 30,
-      "wind_dir_deg": 257,
-      "wind_speed_kmh": 6,
-      "wind_gust_kmh": null,
-      "wind_speed_kn": 3.3,
-      "wind_gust_kn": null,
       "stale": false,
       "quality": "ok"
     },
