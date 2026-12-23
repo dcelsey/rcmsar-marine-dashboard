@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-23T17:59:02.961Z",
+  "generated_at": "2026-12-23T18:01:42.947Z",
   "sources": [
     "msc-geomet-swob-realtime",
     "noaa-ndbc"
   ],
-  "degraded": false,
-  "station_count": 113,
+  "degraded": true,
+  "station_count": 111,
   "stations": [
     {
       "id": "swob:1016640",
@@ -1249,23 +1249,6 @@
       "quality": "ok"
     },
     {
-      "id": "swob:1108395",
-      "source": "swob",
-      "name": "Vancouver International",
-      "lat": 49.1947,
-      "lon": -123.184,
-      "elevation_m": 4,
-      "obs_time": "2026-12-23T17:00:00.000Z",
-      "cadence_min": 46,
-      "wind_dir_deg": 71,
-      "wind_speed_kmh": 10,
-      "wind_gust_kmh": null,
-      "wind_speed_kn": 5.6,
-      "wind_gust_kn": null,
-      "stale": false,
-      "quality": "ok"
-    },
-    {
       "id": "swob:1085836",
       "source": "swob",
       "name": "OOTSA LAKE SKINS LAKE",
@@ -1807,23 +1790,6 @@
       "wind_speed_kn": 3.6,
       "wind_gust_kn": null,
       "stale": false,
-      "quality": "ok"
-    },
-    {
-      "id": "swob:BC_WMB_208",
-      "source": "swob",
-      "name": "TATLA LAKE HUB",
-      "lat": 51.90667,
-      "lon": -124.605,
-      "elevation_m": 945,
-      "obs_time": "2026-12-23T15:00:00.000Z",
-      "cadence_min": null,
-      "wind_dir_deg": 50,
-      "wind_speed_kmh": 6,
-      "wind_gust_kmh": null,
-      "wind_speed_kn": 3.1,
-      "wind_gust_kn": null,
-      "stale": true,
       "quality": "ok"
     },
     {
