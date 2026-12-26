@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-26T16:46:13.252Z",
+  "generated_at": "2026-12-26T17:01:29.756Z",
   "sources": [
     "msc-geomet-swob-realtime",
     "noaa-ndbc"
   ],
-  "degraded": false,
-  "station_count": 111,
+  "degraded": true,
+  "station_count": 109,
   "stations": [
     {
       "id": "swob:1015630",
@@ -688,23 +688,6 @@
       "quality": "ok"
     },
     {
-      "id": "swob:1100031",
-      "source": "swob",
-      "name": "Abbotsford",
-      "lat": 49.0253,
-      "lon": -122.36,
-      "elevation_m": 59.1,
-      "obs_time": "2026-12-26T16:00:00.000Z",
-      "cadence_min": 38,
-      "wind_dir_deg": 278,
-      "wind_speed_kmh": 5,
-      "wind_gust_kmh": null,
-      "wind_speed_kn": 2.7,
-      "wind_gust_kn": null,
-      "stale": false,
-      "quality": "ok"
-    },
-    {
       "id": "swob:1032731",
       "source": "swob",
       "name": "ESTEVAN POINT CS",
@@ -905,23 +888,6 @@
       "wind_gust_kmh": 40,
       "wind_speed_kn": 13.6,
       "wind_gust_kn": 21.8,
-      "stale": false,
-      "quality": "ok"
-    },
-    {
-      "id": "swob:1066482",
-      "source": "swob",
-      "name": "Prince Rupert",
-      "lat": 54.2859,
-      "lon": -130.445,
-      "elevation_m": 35.4,
-      "obs_time": "2026-12-26T16:00:00.000Z",
-      "cadence_min": 43,
-      "wind_dir_deg": 115,
-      "wind_speed_kmh": 17,
-      "wind_gust_kmh": 37,
-      "wind_speed_kn": 9,
-      "wind_gust_kn": 20,
       "stale": false,
       "quality": "ok"
     },
